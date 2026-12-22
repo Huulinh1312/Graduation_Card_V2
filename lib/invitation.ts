@@ -14,8 +14,8 @@ export const EVENT_INFO = {
   address: "Số 02 Võ Oanh, Phường Thạnh Mỹ Tây, TP.HCM",
   campusNote: "Cơ sở chính UTH",
   closingMessage: "ĐẾN CHƠI VỚI MÌNH NHA!",
-  phoneDisplay: "0347.710.780",
-  phoneRaw: "0347710780",
+  phoneDisplay: "0967.895.033",
+  phoneRaw: "0967895033",
   defaultGuest: "CỐT",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Giao+th%C3%B4ng+V%E1%BA%ADn+t%E1%BA%A3i+TP.HCM+02+V%C3%B5+Oanh+TP.HCM",
@@ -26,7 +26,7 @@ export const EVENT_INFO = {
     ) +
     "&dates=20261227T080000Z/20261227T120000Z&details=" +
     encodeURIComponent(
-      "Thân mời đến chung vui Lễ Tốt Nghiệp ngành Kinh tế Vận tải Biển (UTH). Liên hệ: 0347.710.780"
+      "Thân mời đến chung vui Lễ Tốt Nghiệp ngành Kinh tế Vận tải Biển (UTH). Liên hệ: 0967.895.033"
     ) +
     "&location=" +
     encodeURIComponent(
@@ -88,7 +88,7 @@ export function downloadGraduationIcs() {
     "DTSTART:20261227T080000Z",
     "DTEND:20261227T120000Z",
     "SUMMARY:Lễ Tốt Nghiệp UTH — Kinh tế Vận tải Biển",
-    "DESCRIPTION:Chuyến tàu thanh xuân chuẩn bị cập bến! Hẹn gặp bạn tại Trường ĐH Giao thông Vận tải TP.HCM (UTH). Liên hệ: 0347.710.780",
+    "DESCRIPTION:Chuyến tàu thanh xuân chuẩn bị cập bến! Hẹn gặp bạn tại Trường ĐH Giao thông Vận tải TP.HCM (UTH). Liên hệ: 0967.895.033",
     "LOCATION:Số 02 Võ Oanh, Phường Thạnh Mỹ Tây, TP.HCM (Cơ sở chính UTH)",
     "STATUS:CONFIRMED",
     "END:VEVENT",

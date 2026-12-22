@@ -4,9 +4,9 @@ Trang web **Thiệp Mời Lễ Tốt Nghiệp Tương Tác (Interactive Digital 
 
 ---
 
-## 1. Hướng dẫn chèn 2 ảnh thật trước khi push lên GitHub
+## 1. Ảnh thiệp mời
 
-Thư mục `public/images/` đã được tạo sẵn cùng 2 ảnh mẫu (placeholder). Trước khi push lên GitHub hoặc deploy lên Vercel, bạn chỉ cần **ghi đè 2 file ảnh thật của mình** đúng theo tên và đường dẫn sau:
+Hai ảnh chân dung và khuôn viên UTH hiện được lưu trong `public/images/`. Muốn thay ảnh, hãy ghi đè đúng file tương ứng:
 
 1. **Ảnh chân dung nhân vật chính:**
    - Đường dẫn: `public/images/avatar.jpg`
@@ -15,7 +15,7 @@ Thư mục `public/images/` đã được tạo sẵn cùng 2 ảnh mẫu (place
    - Đường dẫn: `public/images/uth-campus.jpg`
    - Khuyến nghị: Tỉ lệ ngang `16:10` hoặc `16:9` (ví dụ `1200x750px`), định dạng `.jpg` hoặc `.jpeg`.
 
-> **Lưu ý:** Giữ nguyên đúng tên file `avatar.jpg` và `uth-campus.jpg` trong thư mục `public/images/` để website tự động hiển thị ảnh mới mà không cần sửa code.
+> **Lưu ý:** Giữ nguyên đúng tên file `avatar.jpg` và `uth-campus.jpg` trong thư mục `public/images/` để website tự động hiển thị ảnh mà không cần sửa code.
 
 ---
 
@@ -28,7 +28,7 @@ Thư mục `public/images/` đã được tạo sẵn cùng 2 ảnh mẫu (place
   - Có sẵn nút **Tạo link mời riêng** ngay trên giao diện để nhập tên bạn bè và copy nhanh đường dẫn chia sẻ.
 - **Đồng hồ đếm ngược thời gian thực:** Đếm ngược từng giây tới `15:00:00 — Chủ Nhật, ngày 27/12/2026 (GMT+7)`.
 - **Sơ đồ hải trình (Timeline):** Đường hải trình uốn lượn nối các mốc *Đón khách & Check-in -> Chụp ảnh lưu niệm tại UTH -> Trao bằng & Vinh danh -> Tiệc chia vui*.
-- **Địa điểm & Tiện ích:** Nút mở **Google Maps** đến *Số 02 Võ Oanh, Phường Thạnh Mỹ Tây, TP.HCM*, nút **Lưu vào lịch (.ics / Google Calendar)**, nút **Gọi điện (`tel:0347710780`)** và **Copy SĐT** nhanh.
+- **Địa điểm & Tiện ích:** Nút mở **Google Maps** đến *Số 02 Võ Oanh, Phường Thạnh Mỹ Tây, TP.HCM*, nút **Lưu vào lịch (.ics / Google Calendar)**, nút **Gọi điện (`tel:0967895033`)** và **Copy SĐT** nhanh.
 - **RSVP & Nhật ký hải trình:** Cho phép khách mời xác nhận *Sẽ tham gia / Có thể đến trễ* và gửi lời chúc (lưu vào `localStorage` để hiển thị ngay trên trang).
 - **Micro-interactions:** Thanh tiến trình cuộn tàu container lướt trên mặt biển, hiệu ứng nghiêng 3D khi di chuột vào thẻ/khung ảnh, và sóng biển nhấp nhô ở chân trang.
 
