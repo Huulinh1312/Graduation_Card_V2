@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     locale: "vi_VN",
     images: [
       {
-        url: "/images/uth-campus.jpg",
+        url: "/images/uth-campus-2026.jpg",
         width: 1200,
         height: 750,
         alt: "Thiệp mời Lễ Tốt Nghiệp UTH - Kinh tế Vận tải Biển",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     title: "TỐT NGHIỆP NHA! — Lễ Tốt Nghiệp UTH 2026",
     description:
       "15:00 — Chủ Nhật, ngày 27/12/2026 | Đại học Giao thông Vận tải TP.HCM (UTH)",
-    images: ["/images/uth-campus.jpg"],
+    images: ["/images/uth-campus-2026.jpg"],
   },
 };
 

@@ -70,6 +70,17 @@ export default function HeroSection({
           transition={{ duration: 0.5 }}
           className="text-center max-w-3xl mx-auto"
         >
+          <div className="mb-5 inline-flex rounded-2xl bg-white/90 px-4 py-2 shadow-sm border border-[#0F294A]/10">
+            <Image
+              src="/images/uth-logo.png"
+              alt="Logo Trường Đại học Giao thông Vận tải TP.HCM"
+              width={1000}
+              height={190}
+              className="h-auto w-64 sm:w-72"
+              priority
+            />
+          </div>
+
           <div className="inline-flex flex-wrap items-center justify-center gap-2 rounded-full bg-white/85 backdrop-blur-md border border-[#0F294A]/15 px-4 py-2 shadow-sm mb-5">
             <Anchor className="w-4 h-4 text-[#EA580C]" />
             <span className="text-xs sm:text-sm font-bold text-[#0F294A] tracking-wide">
@@ -141,7 +152,7 @@ export default function HeroSection({
 
                 <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-[#E0F2FE] border border-[#0F294A]/10">
                   <Image
-                    src="/images/avatar.jpg"
+                    src="/images/graduation-portrait-2026.jpg"
                     alt="Ảnh chân dung nhân vật chính Lễ Tốt Nghiệp UTH"
                     fill
                     priority
@@ -176,7 +187,7 @@ export default function HeroSection({
               <div className="relative rounded-3xl bg-white p-3.5 sm:p-4 shadow-[0_20px_45px_rgba(15,41,74,0.14)] border-2 border-[#0F294A]/15">
                 <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-[#E0F2FE] border border-[#0F294A]/10">
                   <Image
-                    src="/images/uth-campus.jpg"
+                    src="/images/uth-campus-2026.jpg"
                     alt="Khuôn viên Trường Đại học Giao thông Vận tải TP.HCM (UTH)"
                     fill
                     priority

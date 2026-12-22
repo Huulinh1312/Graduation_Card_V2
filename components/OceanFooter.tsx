@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { Anchor, Compass } from "lucide-react";
 import { EVENT_INFO } from "@/lib/invitation";
 import { ContainerShipSvg } from "./MaritimeVectors";
@@ -45,6 +46,16 @@ export default function OceanFooter() {
       {/* Footer Content on Deep Sea Navy */}
       <div className="bg-[#0F294A] px-4 pt-6 pb-8 text-center">
         <div className="mx-auto max-w-3xl space-y-3">
+          <div className="inline-flex rounded-xl bg-white px-3 py-1.5">
+            <Image
+              src="/images/uth-logo.png"
+              alt="Logo Trường Đại học Giao thông Vận tải TP.HCM"
+              width={1000}
+              height={190}
+              className="h-auto w-56"
+            />
+          </div>
+
           <div className="inline-flex items-center gap-2 text-[#F59E0B]">
             <Anchor className="w-4 h-4" />
             <span className="font-mono text-xs uppercase tracking-[0.2em]">

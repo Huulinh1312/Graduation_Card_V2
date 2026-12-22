@@ -4,18 +4,19 @@ Trang web **Thiệp Mời Lễ Tốt Nghiệp Tương Tác (Interactive Digital 
 
 ---
 
-## 1. Ảnh thiệp mời
+## 1. Logo trường và ảnh thiệp mời
 
-Hai ảnh chân dung và khuôn viên UTH hiện được lưu trong `public/images/`. Muốn thay ảnh, hãy ghi đè đúng file tương ứng:
+Logo trường cùng hai ảnh chân dung và khuôn viên UTH hiện được lưu trong `public/images/`. Muốn thay ảnh, hãy ghi đè đúng file tương ứng:
 
-1. **Ảnh chân dung nhân vật chính:**
-   - Đường dẫn: `public/images/avatar.jpg`
+1. **Logo Trường UTH:** `public/images/uth-logo.png`
+2. **Ảnh chân dung nhân vật chính:**
+   - Đường dẫn: `public/images/graduation-portrait-2026.jpg`
    - Khuyến nghị: Tỉ lệ dọc `4:5` hoặc `3:4` (ví dụ `800x1000px`), định dạng `.jpg` hoặc `.jpeg`.
-2. **Ảnh khuôn viên trường ĐH Giao thông Vận tải TP.HCM (UTH):**
-   - Đường dẫn: `public/images/uth-campus.jpg`
+3. **Ảnh khuôn viên trường ĐH Giao thông Vận tải TP.HCM (UTH):**
+   - Đường dẫn: `public/images/uth-campus-2026.jpg`
    - Khuyến nghị: Tỉ lệ ngang `16:10` hoặc `16:9` (ví dụ `1200x750px`), định dạng `.jpg` hoặc `.jpeg`.
 
-> **Lưu ý:** Giữ nguyên đúng tên file `avatar.jpg` và `uth-campus.jpg` trong thư mục `public/images/` để website tự động hiển thị ảnh mà không cần sửa code.
+> **Lưu ý:** Giữ nguyên đúng tên file trong thư mục `public/images/` để website tự động hiển thị ảnh mà không cần sửa code.
 
 ---
 
@@ -50,6 +51,6 @@ npm run start
 ```
 
 ### Deploy lên Vercel
-1. Đưa 2 ảnh thật vào `public/images/avatar.jpg` và `public/images/uth-campus.jpg`.
+1. Đưa logo trường và 2 ảnh thật vào các file tương ứng trong `public/images/`.
 2. Push toàn bộ mã nguồn lên GitHub repository của bạn.
 3. Truy cập [vercel.com](https://vercel.com) → **Add New Project** → chọn repository → bấm **Deploy** (Vercel tự nhận diện Next.js App Router, không cần cấu hình thêm).
